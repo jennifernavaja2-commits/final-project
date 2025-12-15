@@ -1,0 +1,89 @@
+.contact {
+  padding: 100px 20px;
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #fbfdff 0%, #a8ddff 100%); /* soft sky-blue gradient */
+  box-shadow: 0 10px 25px rgba(0, 123, 255, 0.15);
+}
+
+.contact h2 {
+  font-size: 38px;
+  color: #489efa; /* sky blue heading */
+  margin-bottom: 30px;
+  position: relative;
+  display: inline-block;
+}
+
+/* Centered underline */
+.contact h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: #6fb4fd;
+  margin: 8px auto 0;
+  border-radius: 2px;
+}
+
+.contact p {
+  font-size: 18px;
+  color: #1d3557;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+/* Contact card */
+.contact-box {
+  background: #55b8f1;
+  padding: 30px 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 123, 255, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  max-width: 500px;
+  margin: 0 auto 20px;
+}
+
+.contact-box:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 12px 28px rgba(0, 123, 255, 0.2);
+}
+
+.contact-box p {
+  font-size: 16px;
+  margin: 10px 0;
+}
+
+.contact-box strong {
+  color: #007bff;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .contact h2 {
+    font-size: 32px;
+  }
+
+  .contact p, .contact-box p {
+    font-size: 16px;
+  }
+
+  .contact-box {
+    padding: 25px 20px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .contact h2 {
+    font-size: 28px;
+  }
+
+  .contact-box {
+    padding: 20px 15px;
+  }
+
+  .contact p, .contact-box p {
+    font-size: 15px;
+  }
+}

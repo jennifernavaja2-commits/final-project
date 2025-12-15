@@ -1,0 +1,143 @@
+/* === HERO SECTION (Sky Blue Professional Design) === */
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 70px 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 40px;
+  flex-wrap: wrap;
+
+  /* Sky Blue Theme */
+  background: linear-gradient(135deg, #d9ecff 0%, #b6dbff 100%);
+  border-radius: 28px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+
+  /* Soft clean shadow */
+  box-shadow: 0 12px 28px rgba(0, 70, 140, 0.12);
+}
+
+/* --- TEXT CONTENT --- */
+.hero-text {
+  flex: 3;
+  text-align: left;
+  padding-right: 20px;
+  animation: fadeUp 0.8s ease-in-out;
+}
+
+.hero-text h1 {
+  font-size: 50px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #0f0f0f; /* dark blue for better contrast */
+}
+
+.hero-text h1 span {
+  color: #007bff;
+}
+
+.hero-text p {
+  margin: 25px 0 35px;
+  font-size: 18px;
+  color: #1a2f47;
+  max-width: 520px;
+}
+
+/* --- BUTTON --- */
+.btn {
+  display: inline-block;
+  padding: 12px 30px;
+  background: #007bff;
+  color: white;
+  border-radius: 10px;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+
+  transition: 0.28s ease;
+  box-shadow: 0 6px 15px rgba(0, 123, 255, 0.28);
+}
+
+.btn:hover {
+  background: #005fcc;
+  transform: translateY(-3px);
+  box-shadow: 0 12px 20px rgba(0, 123, 255, 0.35);
+}
+
+/* --- IMAGE SECTION --- */
+.hero-image {
+  flex: 1.2;
+  display: flex;
+  justify-content: center;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.profile-pic {
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  object-fit: cover;
+
+  border: 5px solid #ffffff;
+  box-shadow: 0 10px 25px rgba(0, 70, 140, 0.2);
+  transition: 0.3s ease;
+}
+
+.profile-pic:hover {
+  transform: scale(1.06) rotate(1deg);
+}
+
+/* --- ANIMATIONS --- */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* --- RESPONSIVE DESIGN --- */
+@media (max-width: 768px) {
+  .hero {
+    text-align: center;
+    padding: 50px 20px;
+  }
+
+  .hero-text {
+    padding-right: 0;
+  }
+
+  .hero-text h1 {
+    font-size: 40px;
+  }
+
+  .profile-pic {
+    width: 200px;
+    height: 200px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-text h1 {
+    font-size: 32px;
+  }
+
+  .btn {
+    padding: 10px 22px;
+    font-size: 15px;
+  }
+}

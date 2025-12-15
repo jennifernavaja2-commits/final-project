@@ -1,0 +1,100 @@
+.qualifications {
+  padding: 100px 20px;
+  background: #f0f8ff; /* soft sky-blue background */
+  text-align: center; /* center-aligned */
+}
+
+.qualifications h2 {
+  font-size: 38px;
+  color: #007bff; /* sky blue heading */
+  margin-bottom: 50px;
+  font-weight: 700;
+  display: inline-block; /* center with margin auto */
+  position: relative;
+  padding-left: 0; /* remove left padding for center alignment */
+  border-left: none; /* remove vertical accent */
+}
+
+.qualifications h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: #007bff;
+  margin: 8px auto 0; /* center underline */
+  border-radius: 2px;
+}
+
+.qual-grid {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  justify-items: center; /* center cards in grid */
+}
+
+.qual-card {
+  background: #ffffff;
+  padding: 25px 20px;
+  border-radius: 15px;
+  border-left: 6px solid #55bee7; /* accent stays */
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  width: 100%;
+  max-width: 300px; /* constrain width for center alignment */
+}
+
+.qual-card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+}
+
+.qual-card p {
+  margin: 0;
+  font-size: 17px;
+  color: #1d3557;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+/* Optional: subtle background gradient for card */
+.qual-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 5px;
+  height: 100%;
+  border-radius: 15px 0 0 15px;
+  background: linear-gradient(180deg, #55bee7 0%, #007bff 100%);
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 768px) {
+  .qualifications {
+    padding: 70px 15px;
+  }
+
+  .qualifications h2 {
+    font-size: 32px;
+  }
+
+  .qual-card p {
+    font-size: 16px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .qualifications h2 {
+    font-size: 28px;
+  }
+
+  .qual-card {
+    padding: 20px 15px;
+  }
+
+  .qual-card p {
+    font-size: 15px;
+  }
+}

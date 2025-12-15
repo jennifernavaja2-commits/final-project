@@ -1,0 +1,55 @@
+.about {
+  padding: 100px 20px;
+  background: #f9f9f9; /* light background for contrast */
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto;
+  border-radius: 12px; /* slightly rounded edges */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05); /* subtle shadow */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.1); /* subtle lift on hover */
+}
+
+.about h2 {
+  font-size: 36px;
+  color: #73c4f3; /* dark green for headings */
+  margin-bottom: 20px;
+  position: relative;
+  display: inline-block;
+}
+
+.about h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: #053f0d;
+  margin: 8px auto 0; /* underline effect */
+  border-radius: 2px;
+}
+
+.about p {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #333;
+  margin-top: 20px;
+  text-align: justify;
+}
+
+@media screen and (max-width: 768px) {
+  .about {
+    padding: 60px 20px;
+  }
+
+  .about h2 {
+    font-size: 28px;
+  }
+
+  .about p {
+    font-size: 16px;
+  }
+}

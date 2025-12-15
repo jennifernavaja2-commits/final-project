@@ -1,0 +1,72 @@
+.projects {
+  padding: 100px 20px;
+  text-align: left; /* changed from center */
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.projects h2 {
+  font-size: 36px;
+  color: #61c2f0;
+  margin-bottom: 50px;
+  position: relative;
+  display: inline-block;
+}
+
+/* Underline stays left instead of centered */
+.projects h2::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 4px;
+  background: #053f0d;
+  margin: 8px 0 0;  /* changed from auto to 0 (left aligned) */
+  border-radius: 2px;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.project-card {
+  background: white;
+  padding: 25px 20px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+.project-card h3 {
+  font-size: 22px;
+  color: #000000;
+  margin-bottom: 15px;
+}
+
+.project-card p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 768px) {
+  .projects h2 {
+    font-size: 28px;
+  }
+
+  .project-card h3 {
+    font-size: 20px;
+  }
+
+  .project-card p {
+    font-size: 15px;
+  }
+}
